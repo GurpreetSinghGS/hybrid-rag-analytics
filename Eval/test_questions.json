@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "query": "Where did the narrator discover the hidden documents?",
+    "expected_substring": "stash of papers in the wall"
+  },
+  {
+    "query": "What belief did the narrator have about fighting their own battles?",
+    "expected_substring": "unshakeable belief that I had to fight"
+  },
+  {
+    "query": "Who warned Alex about corporate spies?",
+    "expected_substring": "corporate spies"
+  }
+]
