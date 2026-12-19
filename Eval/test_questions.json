@@ -1,14 +1,182 @@
 [
   {
-    "query": "Where did the narrator discover the hidden documents?",
-    "expected_substring": "stash of papers in the wall"
+    "id": 1,
+    "category": "ligature",
+    "query": "What figure did Alex earn from selling his financial modeling software, and how old was he at the time?",
+    "expected_substring": "financial modeling software for eight figures"
   },
   {
-    "query": "What belief did the narrator have about fighting their own battles?",
-    "expected_substring": "unshakeable belief that I had to fight"
+    "id": 2,
+    "category": "ligature",
+    "query": "Which relative served as the official CEO of Archer Group before the leadership change?",
+    "expected_substring": "official CEO of Archer Group"
   },
   {
-    "query": "Who warned Alex about corporate spies?",
-    "expected_substring": "corporate spies"
+    "id": 3,
+    "category": "ligature",
+    "query": "Besides trying to drown Ava, what second method did Michael Chen use to suffocate her in his office?",
+    "expected_substring": "also tried to suffocate me"
+  },
+  {
+    "id": 4,
+    "category": "ligature",
+    "query": "What electrical outlet spacing rule measured along the floor line tipped Alex off to the fake outlet in Ivan's library?",
+    "expected_substring": "six feet apart measured along the floor line"
+  },
+  {
+    "id": 5,
+    "category": "ligature",
+    "query": "What kind of rugs muffled the sound of Alex's footsteps while he searched Ivan's library?",
+    "expected_substring": "Soft Oriental rugs muffled the sound of my footsteps"
+  },
+  {
+    "id": 6,
+    "category": "ligature",
+    "query": "Where behind the fireplace did Alex's parents push him and Nina to hide when the intruders arrived?",
+    "expected_substring": "secret passageway behind the fireplace"
+  },
+  {
+    "id": 7,
+    "category": "exact_entity",
+    "query": "How much did Alex pay for his limited-edition stainless-steel Patek Philippe watch?",
+    "expected_substring": "set me back a cool twenty grand"
+  },
+  {
+    "id": 8,
+    "category": "exact_entity",
+    "query": "What exact date marked Alex Volkov's first birthday as an orphan?",
+    "expected_substring": "October 29, 2006"
+  },
+  {
+    "id": 9,
+    "category": "exact_entity",
+    "query": "What is the maximum membership cap at the Valhalla Club in Washington, D.C.?",
+    "expected_substring": "capped its membership at one hundred members"
+  },
+  {
+    "id": 10,
+    "category": "exact_entity",
+    "query": "Which finance-industry company was the target of Alex's hostile takeover?",
+    "expected_substring": "hostile takeover of Gruppmann Enterprises"
+  },
+  {
+    "id": 11,
+    "category": "exact_entity",
+    "query": "In what Maryland town is Thayer University located?",
+    "expected_substring": "Hazelburg, Maryland, where Thayer was located"
+  },
+  {
+    "id": 12,
+    "category": "exact_entity",
+    "query": "What encrypted messaging site did Alex use to wait for Falcon's midnight reply?",
+    "expected_substring": "Vortex, a fully encrypted messaging site"
+  },
+  {
+    "id": 13,
+    "category": "paraphrase",
+    "query": "What neurological trait stops Alex from ever forgetting personal conversations, events, or past feelings?",
+    "expected_substring": "remember almost everything about their life"
+  },
+  {
+    "id": 14,
+    "category": "paraphrase",
+    "query": "Why does Ava struggle to pursue her ambition of exploring distant countries across the globe?",
+    "expected_substring": "idea of flying over an ocean makes me sick"
+  },
+  {
+    "id": 15,
+    "category": "paraphrase",
+    "query": "How much nightly rest does Alex typically manage to get?",
+    "expected_substring": "only slept two or three hours a night"
+  },
+  {
+    "id": 16,
+    "category": "paraphrase",
+    "query": "What cultural linguistic superstition makes Ava unsettled whenever her nightmares wake her before five in the morning?",
+    "expected_substring": "number four is considered unlucky"
+  },
+  {
+    "id": 17,
+    "category": "paraphrase",
+    "query": "Why did Alex decide to terminate his executive aide after receiving an unwanted phone call from Andrew?",
+    "expected_substring": "fire my assistant for allowing my personal cell information to slip"
+  },
+  {
+    "id": 18,
+    "category": "paraphrase",
+    "query": "How did Alex conceal ownership of his covert Washington residence to keep his uncle unaware?",
+    "expected_substring": "house in D.C. under a shell company name"
+  },
+  {
+    "id": 19,
+    "category": "hard_negative",
+    "query": "What ingredients went into Ava's Phase Disgust experimental cookies for Alex, rather than her red velvet welcome batch?",
+    "expected_substring": "Asparagus, raisins, and garlic brittle"
+  },
+  {
+    "id": 20,
+    "category": "hard_negative",
+    "query": "Who took over protection duties for Princess Bridget once Booth left on paternity leave?",
+    "expected_substring": "bodyguard, but Rhys Larsen"
+  },
+  {
+    "id": 21,
+    "category": "hard_negative",
+    "query": "Who actually ordered the murder of Alex Volkov's parents and sister, rather than Michael Chen?",
+    "expected_substring": "It was Ivan Volkov, my uncle."
+  },
+  {
+    "id": 22,
+    "category": "hard_negative",
+    "query": "Which Crumble & Bake cake did Ava bring for her father's early birthday, as opposed to Josh's Death by Chocolate?",
+    "expected_substring": "your favorite cheesecake from C&B"
+  },
+  {
+    "id": 23,
+    "category": "hard_negative",
+    "query": "How did Ava fight off Liam inside the gala coatroom, rather than outside The Crypt bar?",
+    "expected_substring": "she head-butted him"
+  },
+  {
+    "id": 24,
+    "category": "hard_negative",
+    "query": "Which grade-school teacher reported bruising on Ava's wrists after Michael Chen's office incident, rather than after the lake event?",
+    "expected_substring": "third-grade teacher named Mrs. James"
+  },
+  {
+    "id": 25,
+    "category": "multi_detail",
+    "query": "What two jobs was Ava juggling alongside college classes and extracurriculars?",
+    "expected_substring": "front desk duty at the McCann Gallery, and my side hustle as a photographer"
+  },
+  {
+    "id": 26,
+    "category": "multi_detail",
+    "query": "Which main dishes representing both Ava's and Alex's favorites did Ava pack for their Meridian Hill Park picnic?",
+    "expected_substring": "summer pasta (my favorite), lobster rolls"
+  },
+  {
+    "id": 27,
+    "category": "multi_detail",
+    "query": "What four dishes did Ava's family serve for Thanksgiving dinner instead of turkey and mashed potatoes?",
+    "expected_substring": "roast duck, rice, dumplings, and fish cake soup"
+  },
+  {
+    "id": 28,
+    "category": "multi_detail",
+    "query": "What upfront percentage of the total fee did Alex wire to Falcon to learn who hired them to kill the burglars?",
+    "expected_substring": "twenty-five percent of the fifty grand"
+  },
+  {
+    "id": 29,
+    "category": "multi_detail",
+    "query": "What board game could Alex never beat his little sister at despite his genius IQ, and what was their age gap?",
+    "expected_substring": "beaten Nina at Scrabble for Kids, even though she was two years younger"
+  },
+  {
+    "id": 30,
+    "category": "multi_detail",
+    "query": "How many layers, plus what frosting and filling, made up Josh's favorite dessert from Crumble & Bake?",
+    "expected_substring": "three-layer dark chocolate frosted with fudge and filled with chocolate pudding"
   }
 ]
